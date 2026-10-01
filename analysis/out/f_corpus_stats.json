@@ -1,0 +1,11 @@
+{
+ "nn_median": 0.2909895011603913,
+ "nn_ge_08": 80,
+ "nn_ge_09": 38,
+ "median_words": {
+  "HATE": 21.0,
+  "OFFENSIVE": 11.0,
+  "NEUTRAL": 15.0
+ },
+ "ws_novote_pct": 16.16504854368932
+}

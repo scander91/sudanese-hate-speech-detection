@@ -1,0 +1,33 @@
+\begin{table*}[!t]
+\caption{External macro-F1 (\%, mean $\pm$ SD over five seeds for transferred neural models).}
+\label{tab:external}
+\centering
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{L-HSAB (5,846 tweets)} & \multicolumn{2}{c}{OSACT4 training and development (7,837 tweets)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & Binary & Three-class & Binary & Three-class \\
+\midrule
+\multicolumn{5}{l}{\emph{Direct transfer from Sudanese hybrid labels}} \\
+MARBERTv2 & 68.02 $\pm$ 2.87 & 51.95 $\pm$ 2.43 & \textbf{76.66 $\pm$ 1.84} & \textbf{56.75 $\pm$ 2.58} \\
+MARBERT & 66.56 $\pm$ 3.46 & 51.07 $\pm$ 2.80 & 73.48 $\pm$ 3.17 & 54.39 $\pm$ 2.46 \\
+AraBERTv2 & 67.93 $\pm$ 0.61 & 51.78 $\pm$ 2.46 & 70.42 $\pm$ 1.94 & 54.45 $\pm$ 2.35 \\
+ARBERT & 70.33 $\pm$ 3.10 & 50.51 $\pm$ 2.33 & 68.35 $\pm$ 1.74 & 51.65 $\pm$ 1.71 \\
+CAMeLBERT-DA & 68.44 $\pm$ 2.32 & 52.71 $\pm$ 1.43 & 74.35 $\pm$ 2.13 & 55.63 $\pm$ 0.92 \\
+QARiB & 67.33 $\pm$ 2.32 & 52.16 $\pm$ 1.13 & 74.40 $\pm$ 1.17 & 55.38 $\pm$ 1.73 \\
+SudaBERT-v2 & 67.02 $\pm$ 1.09 & 50.09 $\pm$ 1.00 & 71.68 $\pm$ 3.21 & 53.27 $\pm$ 2.05 \\
+XLM-RoBERTa & 68.65 $\pm$ 1.12 & 52.49 $\pm$ 0.63 & 66.72 $\pm$ 3.68 & 49.74 $\pm$ 2.09 \\
+mBERT & 71.80 $\pm$ 1.22 & \textbf{53.37 $\pm$ 1.25} & 69.39 $\pm$ 1.50 & 50.90 $\pm$ 1.50 \\
+Ensemble & 68.18 $\pm$ 1.39 & 52.73 $\pm$ 1.12 & 74.67 $\pm$ 1.34 & 56.37 $\pm$ 1.57 \\
+Character\ n-gram SVM & \textbf{72.73} & 51.33 & 59.27 & 43.38 \\
+\midrule
+\multicolumn{5}{l}{\emph{Reference models trained on the external data (5-fold CV)}} \\
+MARBERTv2 (in-domain) & 89.40 & 76.91 & 91.60 & 82.32 \\
+Character\ n-gram SVM (in-domain) & 83.48 & 68.87 & 84.57 & 68.59 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\noindent{\footnotesize Bold marks the highest transfer score in each column. Each in-domain reference model is trained once per fold.}
+\end{table*}

@@ -1,0 +1,845 @@
+{
+ "n_sentences": 39140,
+ "split_sizes": {
+  "train": 31312,
+  "val": 3914,
+  "test": 3914
+ },
+ "pairwise": {
+  "ws_vs_gpt": {
+   "agree_3class": 0.5518650996423097,
+   "kappa_3class": 0.2163950804905761,
+   "agree_binary": 0.6533469596320899,
+   "kappa_binary": 0.2848223165288314,
+   "confusion_3class_rows_ws_cols_gpt": [
+    [
+     3558,
+     473,
+     1278
+    ],
+    [
+     3499,
+     1695,
+     4522
+    ],
+    [
+     2777,
+     4991,
+     16347
+    ]
+   ]
+  },
+  "ws_vs_llama": {
+   "agree_3class": 0.5148441492079714,
+   "kappa_3class": 0.14032010006480966,
+   "agree_binary": 0.5659938681655595,
+   "kappa_binary": 0.11544399292452234,
+   "confusion_3class_rows_ws_cols_llama": [
+    [
+     2336,
+     1051,
+     1922
+    ],
+    [
+     951,
+     3678,
+     5087
+    ],
+    [
+     654,
+     9324,
+     14137
+    ]
+   ]
+  },
+  "gpt_vs_llama": {
+   "agree_3class": 0.6676545733265202,
+   "kappa_3class": 0.4491438908604988,
+   "agree_binary": 0.7417220235053653,
+   "kappa_binary": 0.47790753294646127,
+   "confusion_3class_rows_gpt_cols_llama": [
+    [
+     3440,
+     2689,
+     3705
+    ],
+    [
+     210,
+     6100,
+     849
+    ],
+    [
+     291,
+     5264,
+     16592
+    ]
+   ]
+  }
+ },
+ "fleiss_kappa_3class": 0.26584319950607993,
+ "fleiss_kappa_binary": 0.291831650411022,
+ "label_distribution_by_source": {
+  "ws": {
+   "NEUTRAL": 24115,
+   "OFFENSIVE": 9716,
+   "HATE": 5309
+  },
+  "gpt": {
+   "NEUTRAL": 22147,
+   "HATE": 9834,
+   "OFFENSIVE": 7159
+  },
+  "llama": {
+   "OFFENSIVE": 14053,
+   "NEUTRAL": 21146,
+   "HATE": 3941
+  }
+ },
+ "label_distribution_hybrid": {
+  "NEUTRAL": 23387,
+  "HATE": 7043,
+  "OFFENSIVE": 8710
+ },
+ "tiers_by_split": {
+  "train": {
+   "majority_vote": 16683,
+   "gpt_tiebreaker": 2102,
+   "full_agreement": 12527
+  },
+  "val": {
+   "majority_vote": 2102,
+   "full_agreement": 1567,
+   "gpt_tiebreaker": 245
+  },
+  "test": {
+   "full_agreement": 1572,
+   "majority_vote": 2100,
+   "gpt_tiebreaker": 242
+  },
+  "all": {
+   "majority_vote": 20885,
+   "gpt_tiebreaker": 2589,
+   "full_agreement": 15666
+  }
+ },
+ "dissenting_source_in_majority_vote": {
+  "llama": 5934,
+  "gpt": 4485,
+  "ws": 10466
+ },
+ "dissenting_source_in_majority_vote_test": {
+  "llama": 568,
+  "ws": 1085,
+  "gpt": 447
+ },
+ "ws_novote": {
+  "all": 6327,
+  "train": 5008,
+  "val": 654,
+  "test": 665,
+  "hybrid_label_of_novote_rows": {
+   "NEUTRAL": 5103,
+   "OFFENSIVE": 877,
+   "HATE": 347
+  }
+ },
+ "lf_train": {
+  "n_train": 31312,
+  "lfs": [
+   {
+    "lf": "lf_tribal_slur_dehumanizing",
+    "polarity": {
+     "HATE": 147
+    },
+    "coverage": 0.004694685743484926,
+    "n_fired": 147,
+    "overlap": 1.0,
+    "conflict": 0.9795918367346939,
+    "agree_gpt": 0.9047619047619048,
+    "agree_llama": 0.7891156462585034,
+    "n_fired_llm_consensus": 120,
+    "agree_llm_consensus": 0.925
+   },
+   {
+    "lf": "lf_tribal_slur_profanity",
+    "polarity": {
+     "HATE": 83
+    },
+    "coverage": 0.00265074092999489,
+    "n_fired": 83,
+    "overlap": 1.0,
+    "conflict": 0.5421686746987951,
+    "agree_gpt": 0.8192771084337349,
+    "agree_llama": 0.7108433734939759,
+    "n_fired_llm_consensus": 66,
+    "agree_llm_consensus": 0.8484848484848485
+   },
+   {
+    "lf": "lf_tribal_slur_violence",
+    "polarity": {
+     "HATE": 91
+    },
+    "coverage": 0.0029062340316811444,
+    "n_fired": 91,
+    "overlap": 1.0,
+    "conflict": 0.5384615384615384,
+    "agree_gpt": 0.945054945054945,
+    "agree_llama": 0.8461538461538461,
+    "n_fired_llm_consensus": 78,
+    "agree_llm_consensus": 0.9615384615384616
+   },
+   {
+    "lf": "lf_tribal_slur_always",
+    "polarity": {
+     "HATE": 2634
+    },
+    "coverage": 0.08412110373019928,
+    "n_fired": 2634,
+    "overlap": 0.5242976461655278,
+    "conflict": 0.4411541381928626,
+    "agree_gpt": 0.8614274867122248,
+    "agree_llama": 0.6442672741078208,
+    "n_fired_llm_consensus": 1848,
+    "agree_llm_consensus": 0.8685064935064936
+   },
+   {
+    "lf": "lf_tribal_name_dehumanizing",
+    "polarity": {
+     "HATE": 43
+    },
+    "coverage": 0.0013732754215636178,
+    "n_fired": 43,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.5348837209302325,
+    "agree_llama": 0.27906976744186046,
+    "n_fired_llm_consensus": 25,
+    "agree_llm_consensus": 0.44
+   },
+   {
+    "lf": "lf_tribal_name_profanity",
+    "polarity": {
+     "HATE": 21
+    },
+    "coverage": 0.000670669391926418,
+    "n_fired": 21,
+    "overlap": 0.5238095238095238,
+    "conflict": 0.38095238095238093,
+    "agree_gpt": 0.5238095238095238,
+    "agree_llama": 0.14285714285714285,
+    "n_fired_llm_consensus": 12,
+    "agree_llm_consensus": 0.25
+   },
+   {
+    "lf": "lf_tribal_name_violence",
+    "polarity": {
+     "HATE": 16
+    },
+    "coverage": 0.000510986203372509,
+    "n_fired": 16,
+    "overlap": 1.0,
+    "conflict": 0.3125,
+    "agree_gpt": 0.6875,
+    "agree_llama": 0.5,
+    "n_fired_llm_consensus": 11,
+    "agree_llm_consensus": 0.6363636363636364
+   },
+   {
+    "lf": "lf_political_dehumanizing",
+    "polarity": {
+     "HATE": 210
+    },
+    "coverage": 0.00670669391926418,
+    "n_fired": 210,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.7952380952380952,
+    "agree_llama": 0.3476190476190476,
+    "n_fired_llm_consensus": 101,
+    "agree_llm_consensus": 0.7029702970297029
+   },
+   {
+    "lf": "lf_political_profanity",
+    "polarity": {
+     "HATE": 139
+    },
+    "coverage": 0.004439192641798671,
+    "n_fired": 139,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.697841726618705,
+    "agree_llama": 0.23741007194244604,
+    "n_fired_llm_consensus": 62,
+    "agree_llm_consensus": 0.5
+   },
+   {
+    "lf": "lf_political_violence",
+    "polarity": {
+     "HATE": 95
+    },
+    "coverage": 0.003033980582524272,
+    "n_fired": 95,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.7263157894736842,
+    "agree_llama": 0.3157894736842105,
+    "n_fired_llm_consensus": 51,
+    "agree_llm_consensus": 0.5882352941176471
+   },
+   {
+    "lf": "lf_violence_incitement_alone",
+    "polarity": {
+     "HATE": 1205
+    },
+    "coverage": 0.03848364844149208,
+    "n_fired": 1205,
+    "overlap": 0.4091286307053942,
+    "conflict": 0.36182572614107883,
+    "agree_gpt": 0.33112033195020746,
+    "agree_llama": 0.15518672199170125,
+    "n_fired_llm_consensus": 784,
+    "agree_llm_consensus": 0.2193877551020408
+   },
+   {
+    "lf": "lf_multiple_tribal_slurs",
+    "polarity": {
+     "HATE": 247
+    },
+    "coverage": 0.007888349514563107,
+    "n_fired": 247,
+    "overlap": 1.0,
+    "conflict": 0.4534412955465587,
+    "agree_gpt": 0.8785425101214575,
+    "agree_llama": 0.6153846153846154,
+    "n_fired_llm_consensus": 154,
+    "agree_llm_consensus": 0.9155844155844156
+   },
+   {
+    "lf": "lf_dehumanizing_violence",
+    "polarity": {
+     "HATE": 68
+    },
+    "coverage": 0.002171691364333163,
+    "n_fired": 68,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.4411764705882353,
+    "agree_llama": 0.23529411764705882,
+    "n_fired_llm_consensus": 47,
+    "agree_llm_consensus": 0.3404255319148936
+   },
+   {
+    "lf": "lf_religious_violence",
+    "polarity": {
+     "HATE": 14
+    },
+    "coverage": 0.0004471129279509453,
+    "n_fired": 14,
+    "overlap": 1.0,
+    "conflict": 0.6428571428571429,
+    "agree_gpt": 0.6428571428571429,
+    "agree_llama": 0.35714285714285715,
+    "n_fired_llm_consensus": 10,
+    "agree_llm_consensus": 0.5
+   },
+   {
+    "lf": "lf_religious_dehumanizing",
+    "polarity": {
+     "HATE": 271
+    },
+    "coverage": 0.00865482881962187,
+    "n_fired": 271,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.4797047970479705,
+    "agree_llama": 0.33948339483394835,
+    "n_fired_llm_consensus": 193,
+    "agree_llm_consensus": 0.42487046632124353
+   },
+   {
+    "lf": "lf_threats_group",
+    "polarity": {
+     "HATE": 61
+    },
+    "coverage": 0.0019481349003576903,
+    "n_fired": 61,
+    "overlap": 0.9672131147540983,
+    "conflict": 0.7213114754098361,
+    "agree_gpt": 0.8852459016393442,
+    "agree_llama": 0.5737704918032787,
+    "n_fired_llm_consensus": 40,
+    "agree_llm_consensus": 0.875
+   },
+   {
+    "lf": "lf_multi_hate_signals",
+    "polarity": {
+     "HATE": 29
+    },
+    "coverage": 0.0009261624936126725,
+    "n_fired": 29,
+    "overlap": 1.0,
+    "conflict": 0.8620689655172413,
+    "agree_gpt": 0.9310344827586207,
+    "agree_llama": 0.7931034482758621,
+    "n_fired_llm_consensus": 25,
+    "agree_llm_consensus": 0.92
+   },
+   {
+    "lf": "lf_klb_with_group",
+    "polarity": {
+     "HATE": 403
+    },
+    "coverage": 0.012870464997445069,
+    "n_fired": 403,
+    "overlap": 1.0,
+    "conflict": 0.9950372208436724,
+    "agree_gpt": 0.71712158808933,
+    "agree_llama": 0.3076923076923077,
+    "n_fired_llm_consensus": 207,
+    "agree_llm_consensus": 0.5748792270531401
+   },
+   {
+    "lf": "lf_profanity_warparty_hate",
+    "polarity": {
+     "HATE": 38
+    },
+    "coverage": 0.0012135922330097086,
+    "n_fired": 38,
+    "overlap": 1.0,
+    "conflict": 1.0,
+    "agree_gpt": 0.631578947368421,
+    "agree_llama": 0.21052631578947367,
+    "n_fired_llm_consensus": 22,
+    "agree_llm_consensus": 0.36363636363636365
+   },
+   {
+    "lf": "lf_profanity_no_group",
+    "polarity": {
+     "OFFENSIVE": 737
+    },
+    "coverage": 0.023537301992846194,
+    "n_fired": 737,
+    "overlap": 0.412483039348711,
+    "conflict": 0.10312075983717775,
+    "agree_gpt": 0.22523744911804613,
+    "agree_llama": 0.3622795115332429,
+    "n_fired_llm_consensus": 511,
+    "agree_llm_consensus": 0.2857142857142857
+   },
+   {
+    "lf": "lf_insults_alone",
+    "polarity": {
+     "OFFENSIVE": 5822
+    },
+    "coverage": 0.1859351047521717,
+    "n_fired": 5822,
+    "overlap": 0.6078667124699416,
+    "conflict": 0.33287530058399173,
+    "agree_gpt": 0.11095843352799725,
+    "agree_llama": 0.2538646513225696,
+    "n_fired_llm_consensus": 3804,
+    "agree_llm_consensus": 0.14143007360672977
+   },
+   {
+    "lf": "lf_threats_no_group",
+    "polarity": {
+     "OFFENSIVE": 173
+    },
+    "coverage": 0.0055250383239652525,
+    "n_fired": 173,
+    "overlap": 0.6994219653179191,
+    "conflict": 0.4393063583815029,
+    "agree_gpt": 0.10404624277456648,
+    "agree_llama": 0.2658959537572254,
+    "n_fired_llm_consensus": 98,
+    "agree_llm_consensus": 0.17346938775510204
+   },
+   {
+    "lf": "lf_dehumanizing_no_group",
+    "polarity": {
+     "OFFENSIVE": 1507
+    },
+    "coverage": 0.04812851303014819,
+    "n_fired": 1507,
+    "overlap": 0.9827471798274718,
+    "conflict": 0.3025879230258792,
+    "agree_gpt": 0.2601194426011944,
+    "agree_llama": 0.41274054412740546,
+    "n_fired_llm_consensus": 1049,
+    "agree_llm_consensus": 0.32125834127740704
+   },
+   {
+    "lf": "lf_profanity_insults",
+    "polarity": {
+     "OFFENSIVE": 218
+    },
+    "coverage": 0.006962187020950434,
+    "n_fired": 218,
+    "overlap": 1.0,
+    "conflict": 0.41284403669724773,
+    "agree_gpt": 0.1559633027522936,
+    "agree_llama": 0.29357798165137616,
+    "n_fired_llm_consensus": 138,
+    "agree_llm_consensus": 0.1956521739130435
+   },
+   {
+    "lf": "lf_religious_no_violence",
+    "polarity": {
+     "OFFENSIVE": 581
+    },
+    "coverage": 0.018555186509964232,
+    "n_fired": 581,
+    "overlap": 0.42168674698795183,
+    "conflict": 0.21686746987951808,
+    "agree_gpt": 0.21686746987951808,
+    "agree_llama": 0.47160068846815834,
+    "n_fired_llm_consensus": 318,
+    "agree_llm_consensus": 0.33962264150943394
+   },
+   {
+    "lf": "lf_multi_profanity",
+    "polarity": {
+     "OFFENSIVE": 37
+    },
+    "coverage": 0.001181655595298927,
+    "n_fired": 37,
+    "overlap": 1.0,
+    "conflict": 0.21621621621621623,
+    "agree_gpt": 0.32432432432432434,
+    "agree_llama": 0.4864864864864865,
+    "n_fired_llm_consensus": 26,
+    "agree_llm_consensus": 0.38461538461538464
+   },
+   {
+    "lf": "lf_political_slur_at_least_offensive",
+    "polarity": {
+     "OFFENSIVE": 2890
+    },
+    "coverage": 0.09229688298415943,
+    "n_fired": 2890,
+    "overlap": 0.46089965397923877,
+    "conflict": 0.3134948096885813,
+    "agree_gpt": 0.12837370242214532,
+    "agree_llama": 0.43321799307958475,
+    "n_fired_llm_consensus": 1277,
+    "agree_llm_consensus": 0.2364917776037588
+   },
+   {
+    "lf": "lf_insults_overrides_neutral",
+    "polarity": {
+     "OFFENSIVE": 1452
+    },
+    "coverage": 0.046371997956055185,
+    "n_fired": 1452,
+    "overlap": 1.0,
+    "conflict": 0.30165289256198347,
+    "agree_gpt": 0.19352617079889808,
+    "agree_llama": 0.4084022038567493,
+    "n_fired_llm_consensus": 898,
+    "agree_llm_consensus": 0.2728285077951002
+   },
+   {
+    "lf": "lf_news_no_hate",
+    "polarity": {
+     "NEUTRAL": 1670
+    },
+    "coverage": 0.05333418497700562,
+    "n_fired": 1670,
+    "overlap": 0.5341317365269461,
+    "conflict": 0.03293413173652695,
+    "agree_gpt": 0.8778443113772455,
+    "agree_llama": 0.9550898203592815,
+    "n_fired_llm_consensus": 1466,
+    "agree_llm_consensus": 0.984993178717599
+   },
+   {
+    "lf": "lf_humanitarian_no_hate",
+    "polarity": {
+     "NEUTRAL": 2135
+    },
+    "coverage": 0.06818472151251916,
+    "n_fired": 2135,
+    "overlap": 0.9929742388758782,
+    "conflict": 0.3288056206088993,
+    "agree_gpt": 0.6763466042154567,
+    "agree_llama": 0.8018735362997658,
+    "n_fired_llm_consensus": 1531,
+    "agree_llm_consensus": 0.8758981058131939
+   },
+   {
+    "lf": "lf_reporting_plus_news",
+    "polarity": {
+     "NEUTRAL": 556
+    },
+    "coverage": 0.017756770567194685,
+    "n_fired": 556,
+    "overlap": 1.0,
+    "conflict": 0.32194244604316546,
+    "agree_gpt": 0.7643884892086331,
+    "agree_llama": 0.9388489208633094,
+    "n_fired_llm_consensus": 437,
+    "agree_llm_consensus": 0.9633867276887872
+   },
+   {
+    "lf": "lf_war_party_news",
+    "polarity": {
+     "NEUTRAL": 552
+    },
+    "coverage": 0.01762902401635156,
+    "n_fired": 552,
+    "overlap": 1.0,
+    "conflict": 0.322463768115942,
+    "agree_gpt": 0.7427536231884058,
+    "agree_llama": 0.9456521739130435,
+    "n_fired_llm_consensus": 423,
+    "agree_llm_consensus": 0.9645390070921985
+   },
+   {
+    "lf": "lf_dialect_no_hate",
+    "polarity": {
+     "NEUTRAL": 5731
+    },
+    "coverage": 0.18302887072049054,
+    "n_fired": 5731,
+    "overlap": 1.0,
+    "conflict": 0.0,
+    "agree_gpt": 0.6011167335543535,
+    "agree_llama": 0.4269760949223521,
+    "n_fired_llm_consensus": 3773,
+    "agree_llm_consensus": 0.5510204081632653
+   },
+   {
+    "lf": "lf_no_negative_with_positive",
+    "polarity": {
+     "NEUTRAL": 6667
+    },
+    "coverage": 0.21292156361778233,
+    "n_fired": 6667,
+    "overlap": 1.0,
+    "conflict": 0.0,
+    "agree_gpt": 0.6235188240587971,
+    "agree_llama": 0.4895755212239388,
+    "n_fired_llm_consensus": 4494,
+    "agree_llm_consensus": 0.6123720516243881
+   },
+   {
+    "lf": "lf_short_clean",
+    "polarity": {
+     "NEUTRAL": 5905
+    },
+    "coverage": 0.18858584568216658,
+    "n_fired": 5905,
+    "overlap": 0.2853513971210838,
+    "conflict": 0.0,
+    "agree_gpt": 0.6204911092294666,
+    "agree_llama": 0.4022015241320914,
+    "n_fired_llm_consensus": 3825,
+    "agree_llm_consensus": 0.5401307189542484
+   },
+   {
+    "lf": "lf_humanitarian_dialect",
+    "polarity": {
+     "NEUTRAL": 471
+    },
+    "coverage": 0.015042156361778232,
+    "n_fired": 471,
+    "overlap": 1.0,
+    "conflict": 0.0,
+    "agree_gpt": 0.7643312101910829,
+    "agree_llama": 0.7876857749469215,
+    "n_fired_llm_consensus": 378,
+    "agree_llm_consensus": 0.8703703703703703
+   },
+   {
+    "lf": "lf_reporting_no_hate",
+    "polarity": {
+     "NEUTRAL": 2388
+    },
+    "coverage": 0.07626469085334696,
+    "n_fired": 2388,
+    "overlap": 0.40996649916247907,
+    "conflict": 0.02847571189279732,
+    "agree_gpt": 0.6344221105527639,
+    "agree_llama": 0.8136515912897823,
+    "n_fired_llm_consensus": 1609,
+    "agree_llm_consensus": 0.8794282162834058
+   },
+   {
+    "lf": "lf_tribal_name_news",
+    "polarity": {
+     "NEUTRAL": 58
+    },
+    "coverage": 0.001852324987225345,
+    "n_fired": 58,
+    "overlap": 1.0,
+    "conflict": 0.1896551724137931,
+    "agree_gpt": 0.7413793103448276,
+    "agree_llama": 0.9137931034482759,
+    "n_fired_llm_consensus": 45,
+    "agree_llm_consensus": 0.9555555555555556
+   },
+   {
+    "lf": "lf_hate_overrides_news",
+    "polarity": {
+     "HATE": 52
+    },
+    "coverage": 0.001660705160960654,
+    "n_fired": 52,
+    "overlap": 1.0,
+    "conflict": 0.8461538461538461,
+    "agree_gpt": 0.5961538461538461,
+    "agree_llama": 0.21153846153846154,
+    "n_fired_llm_consensus": 31,
+    "agree_llm_consensus": 0.3548387096774194
+   },
+   {
+    "lf": "lf_dehumanizing_standalone_offensive",
+    "polarity": {
+     "OFFENSIVE": 1764
+    },
+    "coverage": 0.05633622892181911,
+    "n_fired": 1764,
+    "overlap": 1.0,
+    "conflict": 0.4257369614512472,
+    "agree_gpt": 0.23866213151927437,
+    "agree_llama": 0.413265306122449,
+    "n_fired_llm_consensus": 1193,
+    "agree_llm_consensus": 0.30176026823134955
+   }
+  ],
+  "any_lf_coverage": 0.8400613183444047,
+  "mean_lfs_fired_when_any": 1.7936815693430657,
+  "rows_with_conflict": 0.1055186509964231,
+  "lf_vote_label_totals": {
+   "HATE": 5867,
+   "OFFENSIVE": 15181,
+   "NEUTRAL": 26133
+  }
+ },
+ "aggregation": {
+  "inverse_coverage_weighted (frozen)": {
+   "all_rows": {
+    "n": 39140,
+    "agree_gpt": 0.5518650996423097,
+    "agree_llama": 0.5148441492079714,
+    "agree_llm_consensus": 0.5994948721873565,
+    "n_llm_consensus": 26132,
+    "kappa_gpt": 0.2163950804905761,
+    "kappa_llama": 0.14032010006480966
+   },
+   "rows_with_lf_vote": {
+    "n": 32813,
+    "agree_gpt": 0.5165635571267485,
+    "agree_llama": 0.4929448694115137,
+    "agree_llm_consensus": 0.560851692762459,
+    "n_llm_consensus": 21651,
+    "kappa_gpt": 0.20774984122162055,
+    "kappa_llama": 0.1412681698651702
+   },
+   "label_distribution": {
+    "NEUTRAL": 24115,
+    "OFFENSIVE": 9716,
+    "HATE": 5309
+   },
+   "hybrid_labels_changed_vs_frozen": 0,
+   "hybrid_labels_changed_test": 0,
+   "tiers_if_used": {
+    "majority_vote": 20885,
+    "gpt_tiebreaker": 2589,
+    "full_agreement": 15666
+   }
+  },
+  "unweighted_plurality": {
+   "all_rows": {
+    "n": 39140,
+    "agree_gpt": 0.5353602452733777,
+    "agree_llama": 0.5021461420541645,
+    "agree_llm_consensus": 0.5809352517985612,
+    "n_llm_consensus": 26132,
+    "kappa_gpt": 0.19882074885128598,
+    "kappa_llama": 0.11731217261855686
+   },
+   "rows_with_lf_vote": {
+    "n": 32813,
+    "agree_gpt": 0.49687623807637216,
+    "agree_llama": 0.47779843354767926,
+    "agree_llm_consensus": 0.5384508798669807,
+    "n_llm_consensus": 21651,
+    "kappa_gpt": 0.18770229990450582,
+    "kappa_llama": 0.11458746832044275
+   },
+   "label_distribution": {
+    "NEUTRAL": 23391,
+    "OFFENSIVE": 10997,
+    "HATE": 4752
+   },
+   "hybrid_labels_changed_vs_frozen": 430,
+   "hybrid_labels_changed_test": 41,
+   "tiers_if_used": {
+    "majority_vote": 21197,
+    "gpt_tiebreaker": 2762,
+    "full_agreement": 15181
+   }
+  },
+  "dawid_skene": {
+   "all_rows": {
+    "n": 39140,
+    "agree_gpt": 0.358456821665815,
+    "agree_llama": 0.39453244762391415,
+    "agree_llm_consensus": 0.38783866523802235,
+    "n_llm_consensus": 26132,
+    "kappa_gpt": 0.04187212805599949,
+    "kappa_llama": -0.028657599342670093
+   },
+   "rows_with_lf_vote": {
+    "n": 32813,
+    "agree_gpt": 0.2858623106695517,
+    "agree_llama": 0.3494346752811386,
+    "agree_llm_consensus": 0.3053900512678398,
+    "n_llm_consensus": 21651,
+    "kappa_gpt": 0.005443272132035659,
+    "kappa_llama": -0.05911259868895491
+   },
+   "label_distribution": {
+    "NEUTRAL": 14658,
+    "OFFENSIVE": 22132,
+    "HATE": 2350
+   },
+   "hybrid_labels_changed_vs_frozen": 3628,
+   "hybrid_labels_changed_test": 343,
+   "tiers_if_used": {
+    "majority_vote": 25199,
+    "full_agreement": 10135,
+    "gpt_tiebreaker": 3806
+   }
+  },
+  "dawid_skene_latent_prior_train": [
+   0.7267913349917484,
+   0.06028708724537157,
+   0.21292157776589926
+  ],
+  "dawid_skene_latent_to_label": {
+   "0": "OFFENSIVE",
+   "1": "HATE",
+   "2": "NEUTRAL"
+  },
+  "dawid_skene_latent_vs_unweighted_vote_train": [
+   [
+    3374.0,
+    7332.0,
+    7055.0
+   ],
+   [
+    400.0,
+    1476.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    6667.0
+   ]
+  ],
+  "n_rows_with_lf_vote": 32813
+ }
+}
